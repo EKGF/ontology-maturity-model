@@ -5,13 +5,13 @@
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix ekgmm: <https://raw.githubusercontent.com/EKGF/ontology-maturity-model/main/maturity-model.ttl#> .
-@prefix maturity-site: <https://maturity.ekgf.org/id/> .
+@prefix maturity-site: <https://ekgf.org/maturity/id/> .
 @base <https://raw.githubusercontent.com/EKGF/ontology-maturity-model/main/maturity-model.ttl#> .
 
 <https://raw.githubusercontent.com/EKGF/ontology-maturity-model/main/maturity-model.ttl#> rdf:type owl:Ontology ;
                                                                                            rdfs:comment "The Ontology for the Maturity Model for the Enterprise Knowledge Graph"@en ;
                                                                                            rdfs:label "Maturity Model Ontology"@en ;
-                                                                                           rdfs:seeAlso "https://maturity.ekgf.org"^^xsd:anyURI .
+                                                                                           rdfs:seeAlso "https://ekgf.org/maturity/"^^xsd:anyURI .
 
 #################################################################
 #    Annotation properties
@@ -171,7 +171,7 @@ ekgmm:Pillar rdf:type owl:Class ;
 #    Individuals
 #################################################################
 
-###  https://maturity.ekgf.org/id/business-pillar
+###  https://ekgf.org/maturity/id/business-pillar
 maturity-site:business-pillar rdf:type owl:NamedIndividual ,
                                        ekgmm:Pillar ;
                               ekgmm:inModel maturity-site:maturity-model ;
@@ -188,7 +188,7 @@ maturity-site:business-pillar rdf:type owl:NamedIndividual ,
                               ekgmm:iriLocalName "business" .
 
 
-###  https://maturity.ekgf.org/id/data-pillar
+###  https://ekgf.org/maturity/id/data-pillar
 maturity-site:data-pillar rdf:type owl:NamedIndividual ,
                                    ekgmm:Pillar ;
                           ekgmm:pillarInModel maturity-site:maturity-model ;
@@ -202,7 +202,7 @@ maturity-site:data-pillar rdf:type owl:NamedIndividual ,
                           ekgmm:iriLocalName "data" .
 
 
-###  https://maturity.ekgf.org/id/level1
+###  https://ekgf.org/maturity/id/level1
 maturity-site:level1 rdf:type owl:NamedIndividual ,
                               ekgmm:Level ;
                      ekgmm:sortKey "level1" ;
@@ -211,7 +211,7 @@ maturity-site:level1 rdf:type owl:NamedIndividual ,
                      ekgmm:iriLocalTypeName "level" .
 
 
-###  https://maturity.ekgf.org/id/level2
+###  https://ekgf.org/maturity/id/level2
 maturity-site:level2 rdf:type owl:NamedIndividual ,
                               ekgmm:Level ;
                      ekgmm:levelInModel maturity-site:maturity-model ;
@@ -221,7 +221,7 @@ maturity-site:level2 rdf:type owl:NamedIndividual ,
                      ekgmm:iriLocalTypeName "level" .
 
 
-###  https://maturity.ekgf.org/id/level3
+###  https://ekgf.org/maturity/id/level3
 maturity-site:level3 rdf:type owl:NamedIndividual ,
                               ekgmm:Level ;
                      ekgmm:levelInModel maturity-site:maturity-model ;
@@ -231,7 +231,7 @@ maturity-site:level3 rdf:type owl:NamedIndividual ,
                      ekgmm:iriLocalTypeName "level" .
 
 
-###  https://maturity.ekgf.org/id/level4
+###  https://ekgf.org/maturity/id/level4
 maturity-site:level4 rdf:type owl:NamedIndividual ,
                               ekgmm:Level ;
                      ekgmm:levelInModel maturity-site:maturity-model ;
@@ -241,7 +241,7 @@ maturity-site:level4 rdf:type owl:NamedIndividual ,
                      ekgmm:iriLocalTypeName "level" .
 
 
-###  https://maturity.ekgf.org/id/level5
+###  https://ekgf.org/maturity/id/level5
 maturity-site:level5 rdf:type owl:NamedIndividual ,
                               ekgmm:Level ;
                      ekgmm:levelInModel maturity-site:maturity-model ;
@@ -251,7 +251,7 @@ maturity-site:level5 rdf:type owl:NamedIndividual ,
                      ekgmm:iriLocalTypeName "level" .
 
 
-###  https://maturity.ekgf.org/id/maturity-model
+###  https://ekgf.org/maturity/id/maturity-model
 maturity-site:maturity-model rdf:type owl:NamedIndividual ,
                                       ekgmm:Model ;
                              ekgmm:hasLevel maturity-site:level1 ,
@@ -267,7 +267,7 @@ maturity-site:maturity-model rdf:type owl:NamedIndividual ,
                              ekgmm:iriLocalName "ekg-maturity" .
 
 
-###  https://maturity.ekgf.org/id/organization-pillar
+###  https://ekgf.org/maturity/id/organization-pillar
 maturity-site:organization-pillar rdf:type owl:NamedIndividual ,
                                            ekgmm:Pillar ;
                                   ekgmm:pillarInModel maturity-site:maturity-model ;
@@ -282,7 +282,7 @@ maturity-site:organization-pillar rdf:type owl:NamedIndividual ,
                                   ekgmm:iriLocalName "organization" .
 
 
-###  https://maturity.ekgf.org/id/technology-pillar
+###  https://ekgf.org/maturity/id/technology-pillar
 maturity-site:technology-pillar rdf:type owl:NamedIndividual ,
                                          ekgmm:Pillar ;
                                 ekgmm:pillarInModel maturity-site:maturity-model ;
